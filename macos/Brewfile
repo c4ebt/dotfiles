@@ -1,0 +1,75 @@
+tap "asmvik/formulae"
+tap "felixkratz/formulae", "https://github.com/FelixKratz/homebrew-formulae"
+tap "homebrew-zathura/zathura"
+tap "mediosz/tap"
+tap "nikitabobko/tap"
+# Get/set bluetooth power and discoverable state
+brew "blueutil"
+# Container runtimes on MacOS (and Linux) with minimal setup
+brew "colima"
+# Pack, ship and run any application as a lightweight container
+brew "docker"
+# Docker CLI plugin for extended build capabilities with BuildKit
+brew "docker-buildx"
+# Isolated development environments using Docker
+brew "docker-compose"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GitHub command-line tool
+brew "gh"
+# Get events and tasks from the macOS calendar database
+brew "ical-buddy"
+# Tools and libraries to manipulate images in select formats
+brew "imagemagick"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
+# Powerful, lightweight programming language
+brew "lua"
+# Port scanning utility for large networks
+brew "nmap"
+# Open-source, cross-platform JavaScript runtime environment
+brew "node"
+# Retrieves currently playing media, and simulates media actions
+brew "nowplaying-cli"
+# PDF rendering library (based on the xpdf-3.0 code base)
+brew "poppler"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# 7-Zip is a file archiver with a high compression ratio
+brew "sevenzip"
+# Change macOS audio source from the command-line
+brew "switchaudio-osx"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Blazing fast terminal file manager written in Rust, based on async I/O
+brew "yazi"
+# Shell extension to navigate your filesystem faster
+brew "zoxide"
+# A window border system for macOS
+brew "felixkratz/formulae/borders", trusted: true
+# Custom macOS statusbar with shell plugin, interaction and graph support
+brew "felixkratz/formulae/sketchybar", trusted: true
+# PDF viewer
+brew "homebrew-zathura/zathura/zathura", trusted: true
+# Poppler backend plugin for zathura
+brew "homebrew-zathura/zathura/zathura-pdf-poppler", trusted: true
+# AeroSpace is an i3-like tiling window manager for macOS
+cask "nikitabobko/tap/aerospace", trusted: true
+cask "font-jetbrains-mono-nerd-font"
+cask "font-sf-pro"
+cask "font-sketchybar-app-font"
+# Tool that provides consistent, highly configurable symbols for apps
+cask "sf-symbols"
+vscode "james-yu.latex-workshop"
+vscode "llvm-vs-code-extensions.lldb-dap"
+vscode "ms-python.debugpy"
+vscode "ms-python.python"
+vscode "ms-python.vscode-pylance"
+vscode "ms-python.vscode-python-envs"
+vscode "nonylene.dark-molokai-theme"
+vscode "swiftlang.swift-vscode"
+vscode "tamasfe.even-better-toml"

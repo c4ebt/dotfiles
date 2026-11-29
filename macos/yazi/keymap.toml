@@ -1,0 +1,7 @@
+[mgr]
+prepend_keymap = [
+  { on = "f", run = "find --smart",   desc = "Find (jump to match)" },
+  { on = "/", run = "filter --smart", desc = "Filter files" },
+  { on = ["g", "f"], run = "cd ~/fintual",  desc = "Go to fintual" },
+  { on = ["g", "u"], run = "cd ~/u",  desc = "Go to u" },
+]
