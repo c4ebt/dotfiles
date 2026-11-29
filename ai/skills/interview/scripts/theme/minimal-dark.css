@@ -1,0 +1,103 @@
+/* Minimal theme (dark). Loaded after vendor/form/styles.css.
+   Color only means something: amber = critical question, blue = selected / recommended / focus,
+   red = error, green/red = diff lines (and green for "done"). Everything else is grayscale.
+   Keep the shared block in sync with minimal-light.css. */
+:root {
+  --bg-body: #111111;
+  --bg-card: #161616;
+  --bg-elevated: #161616;
+  --bg-selected: #242424;
+  --bg-hover: #1c1c1c;
+  --bg-active-tint: transparent;
+  --fg: #e8e8e8;
+  --fg-muted: #a3a3a3;
+  --fg-dim: #7c7c7c;
+  --accent: #7aa2e8;
+  --accent-hover: #93b4ee;
+  --accent-muted: rgba(122, 162, 232, 0.14);
+  --border: #7aa2e8;
+  --border-muted: #2c2c2c;
+  --border-focus: #4a4a4a;
+  --border-active: #3d3d3d;
+  --critical: #e0a43a;
+  --success: #6cc070;
+  --warning: #e0a43a;
+  --error: #f07070;
+  --error-bg: rgba(240, 112, 112, 0.12);
+  --focus-ring: rgba(122, 162, 232, 0.28);
+  --overlay-bg: rgba(17, 17, 17, 0.96);
+  --code-keyword: #c49bdb;
+  --code-string: #9cc58a;
+  --code-number: #d9a066;
+  --code-comment: #6f6f6f;
+  --code-title: #8fb8e8;
+  --code-type: #d8c07a;
+}
+
+/* ---- shared minimal rules ---- */
+:root {
+  --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --font-size-title: 24px;
+  --font-size-question: 16px;
+  --font-size-context: 14px;
+  --font-size-option: 15px;
+  --card-radius: 8px;
+  --q-color-1: var(--accent);
+  --q-color-2: var(--accent);
+  --q-color-3: var(--accent);
+  --q-color-4: var(--accent);
+  --q-color-5: var(--accent);
+  --q-color-6: var(--accent);
+}
+
+body {
+  background-image: none;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+/* No per-question rainbow: every card uses the one accent for selection states. */
+.question-card {
+  --card-accent: var(--accent) !important;
+  border-left: 1px solid var(--border-muted);
+  box-shadow: none;
+  animation: none;
+}
+.question-card.active {
+  box-shadow: none;
+  transform: none;
+  border-color: var(--border-focus);
+}
+
+/* Critical = amber edge, nothing else. Minor = compact (upstream), not dimmed. */
+.question-card.weight-critical,
+.question-card.weight-critical.active {
+  border-left: 3px solid var(--critical);
+  background: var(--bg-card);
+}
+
+.form-footer.active {
+  background: var(--bg-card);
+  border-color: var(--border-focus);
+}
+
+.interview-header p {
+  font-family: var(--font-body);
+  font-size: 15px;
+}
+
+.recommended-pill {
+  font-family: var(--font-body);
+  font-size: 10px;
+  letter-spacing: 0.03em;
+}
+
+/* Syntax highlighting (highlight.js, loaded only when a question has code). Muted on purpose. */
+.hljs-keyword, .hljs-selector-tag, .hljs-built_in, .hljs-doctag { color: var(--code-keyword); }
+.hljs-string, .hljs-regexp, .hljs-addition, .hljs-template-tag { color: var(--code-string); }
+.hljs-number, .hljs-literal, .hljs-symbol, .hljs-bullet { color: var(--code-number); }
+.hljs-comment, .hljs-quote, .hljs-meta { color: var(--code-comment); font-style: italic; }
+.hljs-title, .hljs-title.function_, .hljs-section, .hljs-name { color: var(--code-title); }
+.hljs-type, .hljs-title.class_, .hljs-attr, .hljs-attribute, .hljs-variable.language_ { color: var(--code-type); }

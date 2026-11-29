@@ -1,0 +1,8 @@
+# Scroll distance per step (default 40). Kept small so touchpad scrolling is slow.
+set scroll-step 4
+
+# zathura has no separate keyboard step, so make hjkl scroll 4 steps (= the old 40)
+map j feedkeys "12<Down>"
+map k feedkeys "12<Up>"
+map h feedkeys "12<Left>"
+map l feedkeys "12<Right>"
